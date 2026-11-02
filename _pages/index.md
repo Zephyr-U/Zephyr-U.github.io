@@ -2,7 +2,7 @@
 layout: archive
 title: "About me"
 seo_title: "Chi-Wa U (Zephyr) | Circuits & Systems for Biomedical Applications"
-description: "Chi-Wa U (Zephyr) researches circuits and systems for biomedical applications at the University of Glasgow"
+description: "Chi Wa U (Zephyr) researches circuits and systems for biomedical applications at the University of Glasgow"
 permalink: /
 author_profile: true
 lang: en
