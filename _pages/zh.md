@@ -13,7 +13,7 @@ author_location: "澳门 / 格拉斯哥"
 author_employer: "格拉斯哥大学"
 ---
 
-我是**余志桦（Chi-Wa U）**，也可以叫我 **Zephyr**。我主要研究**面向生物医学应用的电路与系统**，涵盖传感与监测等应用。集成电路设计是其中一条技术路线。
+我是**余志桦（Chi Wa U）**，也可以叫我 **Zephyr**。我主要研究**面向生物医学应用的电路与系统**，涵盖传感与监测等应用。集成电路设计是其中一条技术路线。
 
 我目前在英国**格拉斯哥大学**的 [Microelectronics Lab（meLAB）](https://melabresearch.com/) 担任**博士后研究员（Postdoctoral Research Associate）**，同时继续与**澳门大学微电子研究院（IME）**的[林智声教授](https://ime.um.edu.mo/people/cslam/)合作，共同指导学生开展集成电路研究。
 
