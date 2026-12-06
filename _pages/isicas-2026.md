@@ -11,8 +11,8 @@ locale: en_US
 
 Yin Zhang and Haochen Yu presented two *IEEE Transactions on Circuits and Systems I* papers on Dec. 05, 2026, at IEEE ISICAS 2026, hosted by Politecnico di Torino in Turin, Italy.
 
-* **Yin Zhang** presented a 555 µm² digital temperature sensor in 65 nm CMOS. It operates from −45 to 140 °C for on-chip thermal monitoring in AI processors.
-* **Haochen Yu** presented a 0.35 V BJT-based temperature sensor for cold-start monitoring in energy-harvesting AIoT devices. It operates from −40 to 120 °C without trimming.
+* **Yin Zhang** presented a [555 µm² digital temperature sensor](https://doi.org/10.1109/TCSI.2026.3715416) in 65 nm CMOS. It operates from −45 to 140 °C for on-chip thermal monitoring in AI processors.
+* **Haochen Yu** presented a [0.35 V BJT-based temperature sensor](https://doi.org/10.1109/TCSI.2026.3713052) for cold-start monitoring in energy-harvesting AIoT devices. It operates from −40 to 120 °C without trimming.
 
 <figure class="half">
   <img src="{{ '/images/isicas-2026/yin-zhang.webp' | relative_url }}" width="1200" height="960" alt="Yin Zhang in front of the title slide for the digital temperature sensor paper">
