@@ -9,4 +9,5 @@ sitemap: false
   <url><loc>{{ item.url | absolute_url | xml_escape }}</loc></url>
 {% endfor %}
   <url><loc>{{ "/zh/" | absolute_url | xml_escape }}</loc></url>
+  <url><loc>{{ "/news/isicas-2026/" | absolute_url | xml_escape }}</loc></url>
 </urlset>
