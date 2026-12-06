@@ -18,8 +18,8 @@ I am currently a Postdoctoral Research Associate at the [Microelectronics Lab (m
 Recent News
 ======
 
-* **December 6, 2026** — [Yin Zhang and Haochen Yu present two temperature-sensor papers at ISICAS 2026]({{ '/news/isicas-2026/' | relative_url }}).
-* **June 30, 2026** — Two papers in *IEEE TCAS-I*, led by Haochen Yu and Yin Zhang, will be presented at ISICAS 2026.
+* **Dec. 06, 2026** — [Yin Zhang and Haochen Yu present two temperature-sensor papers at ISICAS 2026]({{ '/news/isicas-2026/' | relative_url }}).
+* **Jun. 30, 2026** — Two papers in *IEEE TCAS-I*, led by Haochen Yu and Yin Zhang, will be presented at ISICAS 2026.
 
 Ongoing Project
 ======

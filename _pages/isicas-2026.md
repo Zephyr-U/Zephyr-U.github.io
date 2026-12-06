@@ -4,11 +4,12 @@ title: "Two temperature-sensor papers at ISICAS 2026"
 description: "Yin Zhang and Haochen Yu present two IEEE TCAS-I papers on integrated temperature sensors at ISICAS 2026 in Turin."
 permalink: /news/isicas-2026/
 date: 2026-12-06
+published_date_format: "%b. %d, %Y"
 lang: en
 locale: en_US
 ---
 
-Yin Zhang and Haochen Yu presented two *IEEE Transactions on Circuits and Systems I* papers on December 5 at IEEE ISICAS 2026, hosted by Politecnico di Torino in Turin, Italy.
+Yin Zhang and Haochen Yu presented two *IEEE Transactions on Circuits and Systems I* papers on Dec. 05, 2026, at IEEE ISICAS 2026, hosted by Politecnico di Torino in Turin, Italy.
 
 * **Yin Zhang** presented a 555 µm² digital temperature sensor in 65 nm CMOS. It operates from −45 to 140 °C for on-chip thermal monitoring in AI processors.
 * **Haochen Yu** presented a 0.35 V BJT-based temperature sensor for cold-start monitoring in energy-harvesting AIoT devices. It operates from −40 to 120 °C without trimming.
